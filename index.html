@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nagah &amp; Mariam – دعوة حفل خطوبة</title>
+<meta name="theme-color" content="#301927">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Tajawal:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<div id="particles" aria-hidden="true"></div>
+
+<!-- ============ OPENING SCREEN ============ -->
+<section id="intro" class="intro">
+  <div class="intro__glow"></div>
+  <p class="intro__line">كل حكاية جميلة ليها بداية...</p>
+  <div class="frame frame--intro">
+    <img src="assets/childhood-photo.jpg" alt="Nagah and Mariam, childhood photograph">
+  </div>
+  <h1 class="names">Nagah <span>&amp;</span> Mariam</h1>
+  <button id="openBtn" class="btn btn--gold" type="button">افتحوا الدعوة</button>
+</section>
+
+<!-- ============ NAVIGATION ============ -->
+<nav id="nav" class="nav" dir="ltr" aria-label="Navigation">
+  <a href="#home">Home</a>
+  <a href="#story">Our Story</a>
+  <a href="#details">Details</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#location">Location</a>
+</nav>
+
+<main id="main" class="main">
+
+  <!-- HERO -->
+  <section id="home" class="section hero">
+    <div class="frame frame--hero reveal">
+      <img src="assets/childhood-photo.jpg" alt="Nagah and Mariam">
+    </div>
+    <h2 class="names names--lg reveal">Nagah <span>&amp;</span> Mariam</h2>
+    <h3 class="headline reveal">من أول الحكاية... لحد أجمل بداية</h3>
+    <p class="lead reveal">بكل الحب والفرحة، يسعدنا دعوتكم لمشاركتنا فرحتنا بحفل خطوبة نجاح ومريم.</p>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" class="section story">
+    <div class="orn reveal" aria-hidden="true"><i></i><b>♥</b><i></i></div>
+    <p class="quote reveal">نجاح نال أميرته،<br>ومريم بقت حبيبته.</p>
+    <p class="lead reveal">حكاية بدأت من زمان، والنهارده بنحتفل بأجمل بداية جديدة.</p>
+  </section>
+
+  <!-- DETAILS -->
+  <section id="details" class="section details">
+    <h2 class="title reveal">تفاصيل المناسبة</h2>
+    <div class="couple reveal">
+      <div><small>Groom</small><strong>Nagah</strong></div>
+      <span>&amp;</span>
+      <div><small>Bride</small><strong>Mariam</strong></div>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+        <small>Date</small><strong>December 10, 2026</strong>
+      </article>
+      <article class="card reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <small>Time</small><strong>7:00 PM</strong>
+      </article>
+      <article class="card reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.800 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>
+        <small>Venue</small><strong>Lovely Wedding Hall</strong>
+        <p>Tanta, Gharbia, Egypt<br>طريق الملاحة، بعد نادي القضاء النهري</p>
+      </article>
+    </div>
+
+    <div id="countdown" class="countdown reveal" aria-live="off">
+      <div><b id="cd-d">00</b><small>Days</small></div>
+      <div><b id="cd-h">00</b><small>Hours</small></div>
+      <div><b id="cd-m">00</b><small>Minutes</small></div>
+      <div><b id="cd-s">00</b><small>Seconds</small></div>
+    </div>
+    <p id="cd-done" class="quote quote--sm" hidden>تمت الفرحة بحمد الله ❤️ شكرًا لكل من شاركنا أجمل لحظاتنا.</p>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section gallery">
+    <h2 class="title reveal">الصور</h2>
+    <div class="gallery__grid">
+      <figure class="reveal" data-i="0"><button type="button" aria-label="تكبير الصورة"><img src="assets/venue-stage.jpg" alt="منصة الخطوبة والجلسة في الهواء الطلق" loading="lazy"></button></figure>
+      <figure class="reveal" data-i="1"><button type="button" aria-label="تكبير الصورة"><img src="assets/venue-entrance.jpg" alt="مدخل Lovely Wedding Hall" loading="lazy"></button></figure>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="location" class="section location">
+    <h2 class="title reveal">الموقع</h2>
+    <p class="venue reveal">Lovely Wedding Hall</p>
+    <p class="lead reveal">طريق الملاحة، بعد نادي القضاء النهري، طنطا، الغربية، مصر.</p>
+    <a class="btn btn--gold reveal" href="https://maps.app.goo.gl/cwgHfZhxFkgNZ7zc8" target="_blank" rel="noopener noreferrer">شوفوا مكان القاعة على الخريطة</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="section footer">
+    <p class="quote quote--sm reveal">وجودكم شرف لنا، وفرحتنا تكمل بوجودكم ❤️</p>
+    <h2 class="names names--lg reveal">Nagah <span>&amp;</span> Mariam</h2>
+    <p class="date reveal">December 10, 2026</p>
+  </footer>
+</main>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" hidden>
+  <button class="lb-x" type="button" aria-label="إغلاق">×</button>
+  <button class="lb-nav lb-prev" type="button" aria-label="السابقة">›</button>
+  <img id="lbImg" alt="">
+  <button class="lb-nav lb-next" type="button" aria-label="التالية">‹</button>
+</div>
+
+<!-- MUSIC (audio file, no video) -->
+<audio id="bgm" src="assets/music.m4a" loop preload="auto"></audio>
+<aside id="music" class="music" hidden>
+  <button id="musicBtn" type="button" aria-label="تشغيل / إيقاف الموسيقى">♪</button>
+  <span id="musicHint" class="music__hint" hidden>اضغطوا لتشغيل الموسيقى</span>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
